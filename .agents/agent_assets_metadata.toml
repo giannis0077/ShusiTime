@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5SX48So8-yiV3xiITwvFP"
+uri = "file://artifacts/sushi-time/public/hero-sushi.png"
+type = "image"
+title = "Hero sushi photography"
+
+[[generated]]
+id = "tYuyeDivt3mTMKbjeLmXE"
+uri = "file://artifacts/sushi-time/public/restaurant-interior.png"
+type = "image"
+title = "Restaurant interior photography"
+
+[[generated]]
+id = "2fPopZIqYTFSzJKqnyKt1"
+uri = "file://attached_assets/generated_images/close_up_of_beautiful_c786.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Nn5g2YAN1KcgcKq2eZhzA"
+uri = "file://attached_assets/generated_images/close_up_of_elegant_97a8.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "jjoXciAVS7mBeAGh2m8Qi"
+uri = "file://attached_assets/generated_images/close_up_of_japanese_a095.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "NcquuEBQaqQu01--zwEcL"
+uri = "file://attached_assets/generated_images/close_up_of_japanese_8f8c.png"
+type = "image"
+title = "generated_image"
