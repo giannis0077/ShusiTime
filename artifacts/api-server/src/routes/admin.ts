@@ -2,7 +2,7 @@ import { Router, type IRouter } from "express";
 import { db, menuCategoriesTable, menuItemsTable, insertMenuCategorySchema, insertMenuItemSchema } from "@workspace/db";
 import { eq } from "drizzle-orm";
 import { adminAuth } from "../middlewares/adminAuth";
-import { z } from "zod/v4";
+import { z } from "zod";
 
 const router: IRouter = Router();
 
